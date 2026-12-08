@@ -12,3 +12,6 @@ Contains:
 *Product listing page
 
 *Shopping cart page
+
+
+It is contained in the repositoru: https://github.com/marshimelish/e-plantShopping
